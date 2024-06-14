@@ -6,7 +6,8 @@ Welcome to the Temporary-File-Downloads wiki!
 
 ### Settings
 
-![image](https://github.com/ramjiirw/File-Downloads-TEMPORARY/assets/160412030/69048e8f-ac91-46f5-9a10-19e600deedcb)
+![image](https://github.com/ramjiirw/File-Downloads-TEMPORARY/assets/160412030/8c8a8370-e380-4aaf-a9ea-d2035b33291c)
+
 
 
 
