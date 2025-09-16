@@ -2,15 +2,9 @@
 
 _**Click file(s) to download**_
 
-Lalpac Report Builder
+Short Term Lets Admin
 
 
-[ReportBuilder1_Manual INTRODUCTION.pdf](https://github.com/user-attachments/files/20675031/ReportBuilder1_Manual.INTRODUCTION.pdf)
-
-[ReportBuilder2_Manual INTERMEDIATE.pdf](https://github.com/user-attachments/files/20675033/ReportBuilder2_Manual.INTERMEDIATE.pdf)
-
-[ReportBuilder3_Manual ADVANCED.pdf](https://github.com/user-attachments/files/20675035/ReportBuilder3_Manual.ADVANCED.pdf)
-
-
+[What's New in Uniform Cumulative Release 10.6.12.pdf](https://github.com/user-attachments/files/22364551/What.s.New.in.Uniform.Cumulative.Release.10.6.12.pdf)
 
 
